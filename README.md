@@ -1,21 +1,16 @@
 # TCL Google TV Debloater 🧹📺
 
-<p align="center">
-  <a href="#türkçe-versiyon">🇹🇷 Türkçe Oku</a> • 
-  <a href="#english-version">🇬🇧 Read in English</a> • 
-  <a href="#русская-версия">🇷🇺 Читать на русском</a>
-</p>
-
----
-
-## Türkçe Versiyon
-
-**TCL Google TV'nizden gereksiz uygulamaları (bloatware) tek komutla temizleyin.** Reklam servisleri, veri toplama yazılımları ve kullanılmayan sistem uygulamalarını güvenle kaldırarak TV'nizin performansını artırın.
-
 [![PowerShell](https://img.shields.io/badge/PowerShell-5.1+-blue.svg?logo=powershell&logoColor=white)](https://docs.microsoft.com/en-us/powershell/)
 [![Platform](https://img.shields.io/badge/Platform-Windows-0078D6.svg?logo=windows&logoColor=white)](https://www.microsoft.com/windows)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![ADB](https://img.shields.io/badge/ADB-Auto%20Download-orange.svg?logo=android&logoColor=white)](https://developer.android.com/tools/releases/platform-tools)
+
+<br>
+
+<details open>
+<summary><h2>🇹🇷 Türkçe Oku (Turkish)</h2></summary>
+
+**TCL Google TV'nizden gereksiz uygulamaları (bloatware) tek komutla temizleyin.** Reklam servisleri, veri toplama yazılımları ve kullanılmayan sistem uygulamalarını güvenle kaldırarak TV'nizin performansını artırın.
 
 ### ⚡ Tek Komutla Çalıştır
 
@@ -41,97 +36,14 @@ irm https://raw.githubusercontent.com/Livvaa/tcl-debloat/main/tcl-debloat.ps1 | 
 
 ### 📋 Kaldırılan Uygulamalar
 
-<details>
-<summary><b>Kategori 1: TCL Bloatware (Veri Toplama ve Reklam)</b></summary>
-<br>
+*Aşağıdaki listedeki paketler tamamen kaldırılır.*
 
-Bu paketler arka planda sürekli çalışarak veri toplar, reklam gösterir ve TV'yi yavaşlatır.
-
-| Paket | Açıklama |
+| Kategori | Açıklama |
 |---|---|
-| `com.tcl.ttvs` | TCL telemetri servisi — 5 ayrı arka plan servisi çalıştırır |
-| `com.tcl.interactive` | İnteraktif reklam/öneri servisi |
-| `tv.samba.ssm.ui` | Samba TV — İzleme alışkanlığı takip yazılımı |
-| `com.tcl.waterfall.overseas` | Ana ekranda sponsorlu içerik |
-| `com.tcl.partnercustomizer` | Zorla uygulama kuran iş ortağı servisi |
-| `com.tcl.useragreement` | Veri paylaşım izni servisi |
-| `com.tcl.logkit` | Arka plan log kaydı servisi |
-| `com.tcl.guard` | Sahte "hızlandırıcı/temizleyici" |
-| `com.tcl.exhibit` | Mağaza demo modu |
-| `com.tcl.messagebox` | Gereksiz bildirim kutusu |
-| `com.tcl.dashboard` | TCL kontrol paneli |
-| `com.tcl.tv.tclhome_passive` | TCL Home reklam eklentisi |
-| `com.tcl.usercenter` | TCL kullanıcı merkezi |
-
-</details>
-
-<details>
-<summary><b>Kategori 2: Android/Google Gereksiz Paketler</b></summary>
-<br>
-
-TV'de hiçbir işe yaramayan telefon özellikleri ve tamamlanmış kurulum servisleri.
-
-| Paket | Açıklama |
-|---|---|
-| `com.google.android.tungsten.setupwraith` | Kurulum sihirbazı (kurulum bitti, ~100 MB RAM boşuna) |
-| `com.google.android.feedback` | Google geri bildirim servisi |
-| `com.google.android.syncadapters.calendar` | Takvim senkronizasyonu |
-| `com.google.android.marvin.talkback` | Ekran okuyucu (erişilebilirlik) |
-| `com.google.android.onetimeinitializer` | Tek seferlik kurulum başlatıcı |
-| `com.google.android.videos` | Google TV Film Kiralama |
-| `com.google.android.tts` | Metin okuma (Text-to-Speech) |
-| `com.google.android.partnersetup` | İş ortağı kurulum servisi |
-| `com.google.android.youtube.tvmusic` | YouTube Music |
-| `com.google.android.play.games` | Google Play Oyunlar |
-| `com.android.providers.calendar` | Takvim sağlayıcı |
-| `com.android.providers.contacts` | Kişiler sağlayıcı |
-| `com.android.printspooler` | Yazıcı kuyruğu |
-| `com.android.dreams.basic` | Temel ekran koruyucu |
-| `com.android.wallpaper.livepicker` | Canlı duvar kağıdı seçici |
-| `com.android.wallpaperbackup` | Duvar kağıdı yedekleme |
-| `com.android.htmlviewer` | HTML görüntüleyici |
-| `com.android.providers.userdictionary` | Kullanıcı sözlüğü |
-| `com.android.cts.priv.ctsshim` | Uyumluluk test paketi |
-| `com.android.cts.ctsshim` | Uyumluluk test paketi (2) |
-| `com.android.managedprovisioning` | İş profili yönetimi |
-| `com.android.hotspot2.osulogin` | Hotspot 2.0 giriş |
-| `com.android.soundpicker` | Ses seçici |
-
-</details>
-
-<details>
-<summary><b>Kategori 3: Kullanılmayan TCL Servisleri</b></summary>
-<br>
-
-| Paket | Açıklama |
-|---|---|
-| `com.tcl.channelplus` | TCL Channel ücretsiz kanallar |
-| `com.tcl.magiconnectfree` | MagiConnect telefon yansıtma |
-| `com.tcl.smartalexa` | Alexa entegrasyonu |
-| `com.tcl.esticker` | Dekoratif ekran sticker'ları |
-| `com.tcl.hearaid` | İşitme cihazı desteği |
-| `com.tcl.repairguide` | Tamir rehberi |
-| `com.tcl.ocean.instructions` | Kullanım kılavuzu |
-| `com.tcl.t_solo` | T-Solo soundbar bağlantısı |
-| `com.tcl.suspension` | Bildirim baloncuğu servisi |
-| `com.tcl.ui_mediaCenter` | Medya merkezi |
-
-</details>
-
-<details>
-<summary><b>Kategori 4: Ön Yüklü Yayın Platformları</b></summary>
-<br>
-
-| Paket | Uygulama |
-|---|---|
-| `com.iqiyi.i18n.tv` | iQIYI |
-| `com.amazon.amazonvideo.livingroom` | Amazon Prime Video |
-| `com.disney.disneyplus` | Disney+ |
-| `com.exxen.android` | Exxen |
-| `com.digiturk.iq.mobil` | beIN Connect |
-| `com.turkcell.ott` | TV+ (Turkcell) |
-
-</details>
+| **TCL Bloatware** | `com.tcl.ttvs`, `com.tcl.interactive`, `tv.samba.ssm.ui`, `com.tcl.waterfall.overseas`, `com.tcl.partnercustomizer`, `com.tcl.useragreement`, `com.tcl.logkit`, `com.tcl.guard`, `com.tcl.exhibit`, `com.tcl.messagebox`, `com.tcl.dashboard`, `com.tcl.tv.tclhome_passive`, `com.tcl.usercenter` |
+| **Google/Android** | `com.google.android.tungsten.setupwraith`, `com.google.android.feedback`, `com.google.android.syncadapters.calendar`, `com.google.android.marvin.talkback`, `com.google.android.onetimeinitializer`, `com.google.android.videos`, `com.google.android.tts`, `com.google.android.partnersetup`, `com.google.android.youtube.tvmusic`, `com.google.android.play.games`, `com.android.providers.calendar`, `com.android.providers.contacts`, `com.android.printspooler`, `com.android.dreams.basic`, `com.android.wallpaper.livepicker`, `com.android.wallpaperbackup`, `com.android.htmlviewer`, `com.android.providers.userdictionary`, `com.android.cts.priv.ctsshim`, `com.android.cts.ctsshim`, `com.android.managedprovisioning`, `com.android.hotspot2.osulogin`, `com.android.soundpicker` |
+| **Kullanılmayan Servisler** | `com.tcl.channelplus`, `com.tcl.magiconnectfree`, `com.tcl.smartalexa`, `com.tcl.esticker`, `com.tcl.hearaid`, `com.tcl.repairguide`, `com.tcl.ocean.instructions`, `com.tcl.t_solo`, `com.tcl.suspension`, `com.tcl.ui_mediaCenter` |
+| **Yayın Platformları** | `com.iqiyi.i18n.tv`, `com.amazon.amazonvideo.livingroom`, `com.disney.disneyplus`, `com.exxen.android`, `com.digiturk.iq.mobil`, `com.turkcell.ott` |
 
 ### 🛡️ Dokunulmayan Kritik Paketler
 
@@ -149,9 +61,10 @@ Script çalıştırmadan önce TV'nizde şu adımları tamamlayın:
 5. **"USB Hata Ayıklama"** seçeneğini **AÇIN**
 6. TV ve bilgisayarınızın **aynı WiFi ağında** olduğundan emin olun
 
----
+</details>
 
-## English Version
+<details>
+<summary><h2>🇬🇧 Read in English</h2></summary>
 
 **Remove unnecessary applications (bloatware) from your TCL Google TV with a single command.** Safely uninstall ad services, telemetry software, and unused system applications to boost your TV's performance.
 
@@ -188,9 +101,10 @@ Complete these steps on your TV before running the script:
 5. **TURN ON "USB Debugging"**
 6. Make sure your TV and PC are on the **same WiFi network**
 
----
+</details>
 
-## Русская версия
+<details>
+<summary><h2>🇷🇺 Читать на русском (Russian)</h2></summary>
 
 **Удалите ненужные приложения (bloatware) с вашего TCL Google TV с помощью одной команды.** Безопасно удаляйте рекламные сервисы, программы телеметрии и неиспользуемые системные приложения, чтобы повысить производительность вашего телевизора.
 
@@ -227,9 +141,11 @@ irm https://raw.githubusercontent.com/Livvaa/tcl-debloat/main/tcl-debloat.ps1 | 
 5. **ВКЛЮЧИТЕ "Отладка по USB"**
 6. Убедитесь, что ваш телевизор и компьютер находятся в **одной сети WiFi**
 
----
+</details>
 
 <br>
+
+---
 
 <div align="center">
 
