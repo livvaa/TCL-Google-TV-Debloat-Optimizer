@@ -284,12 +284,28 @@ Write-Host "   TAMAMLANDI! $totalRemoved paket basariyla kaldirildi." -Foregroun
 Write-Host "  ============================================================" -ForegroundColor Green
 Write-Host ""
 
-# ---- REBOOT ----
-$reboot = Read-Host "  TV'yi yeniden baslatmak ister misiniz? (E/H)"
-if ($reboot -eq "E" -or $reboot -eq "e") {
+# ---- SON ISLEMLER ----
+Write-Section "SON ISLEMLER"
+Write-Host ""
+Write-Host "  1) Gelistirici seceneklerini KAPAT ve Yeniden Baslat (Onerilen)" -ForegroundColor Green
+Write-Host "  2) Gelistirici seceneklerini ACIK BIRAK ve Yeniden Baslat" -ForegroundColor Yellow
+Write-Host "  3) Yeniden baslatma" -ForegroundColor DarkGray
+Write-Host ""
+
+$choice = Read-Host "  Seciminiz (1/2/3)"
+
+if ($choice -eq "1") {
+    Write-Step "Gelistirici secenekleri kapatiliyor ve TV yeniden baslatiliyor..." "INFO"
+    # Arka planda 2 saniye sonra reboot atmasini soyle, o sirada ayarlari kapat
+    & $adb -s $device shell "(sleep 2 && reboot) &" 2>&1 | Out-Null
+    & $adb -s $device shell "settings put global development_settings_enabled 0; settings put global adb_enabled 0" 2>&1 | Out-Null
+    Write-Step "Guvenlik onlemleri alindi! TV birazdan yeniden baslayacak." "OK"
+} elseif ($choice -eq "2") {
     Write-Step "TV yeniden baslatiliyor..." "INFO"
     & $adb -s $device reboot 2>&1 | Out-Null
-    Write-Step "TV yeniden baslatildi!" "OK"
+    Write-Step "TV yeniden baslatildi! (Gelistirici secenekleri hala acik)" "WARN"
+} else {
+    Write-Step "Islem tamamlandi. TV yeniden baslatilmadi." "INFO"
 }
 
 # ---- ADB SUNUCUSUNU DURDUR VE TEMIZLIK ----
@@ -308,21 +324,8 @@ try {
     Write-Host "  Manuel olarak silebilirsiniz: $ptDir" -ForegroundColor DarkGray
 }
 
-# ---- GUVENLIK UYARISI ----
 Write-Host ""
-Write-Host "  ============================================================" -ForegroundColor Red
-Write-Host "   GUVENLIK UYARISI" -ForegroundColor Red
-Write-Host "  ============================================================" -ForegroundColor Red
-Write-Host ""
-Write-Host "  Islemler tamamlandi. Guvenliginiz icin:" -ForegroundColor White
-Write-Host ""
-Write-Host "    1. " -ForegroundColor Red -NoNewline; Write-Host "TV'de Ayarlar > Sistem > Gelistirici Secenekleri'ne gidin"
-Write-Host "    2. " -ForegroundColor Red -NoNewline; Write-Host "'USB Hata Ayiklama' secenegini KAPATIN"
-Write-Host "    3. " -ForegroundColor Red -NoNewline; Write-Host "'Gelistirici Secenekleri' anahtarini KAPATIN"
-Write-Host ""
-Write-Host "  Bu adimlar TV'nize yetkisiz erisimi engeller." -ForegroundColor DarkGray
-Write-Host ""
-Write-Host "  ============================================================" -ForegroundColor DarkGray
-Write-Host ""
-Write-Host "  Iyi seyirler! :)" -ForegroundColor Cyan
+Write-Host "  ============================================================" -ForegroundColor Green
+Write-Host "   GOREV TAMAMLANDI! Iyi seyirler :)" -ForegroundColor Green
+Write-Host "  ============================================================" -ForegroundColor Green
 Write-Host ""
