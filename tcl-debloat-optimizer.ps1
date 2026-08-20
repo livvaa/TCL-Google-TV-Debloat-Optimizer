@@ -1,9 +1,9 @@
 # ============================================================
-#  TCL Google TV - Bloatware Temizleyici v1.0
+#  TCL Google TV Optimizer (Debloater) v1.0
 #  by Livvaa (github.com/Livvaa)
 #
 #  Kullanim:
-#    irm https://raw.githubusercontent.com/Livvaa/tcl-debloat/main/tcl-debloat.ps1 | iex
+#    irm https://raw.githubusercontent.com/Livvaa/tcl-google-tv-debloat-optimizer/main/tcl-debloat-optimizer.ps1 | iex
 # ============================================================
 
 function Show-Banner {
@@ -15,7 +15,7 @@ function Show-Banner {
    | || |___| |___  | |_| |  __/ |_) | | (_) | (_| | ||  __/ |
    |_| \____|_____| |____/ \___|_.__/|_|\___/ \__,_|\__\___|_|
 
-                   TCL Google TV Bloatware Temizleyici v1.0
+                   TCL Google TV Optimizer (Debloater) v1.0
                           by Livvaa
 
 "@
