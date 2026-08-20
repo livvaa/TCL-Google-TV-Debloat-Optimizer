@@ -3,7 +3,7 @@
 #  by Livvaa (github.com/Livvaa)
 #
 #  Kullanim:
-#    irm https://raw.githubusercontent.com/Livvaa/tcl-google-tv-debloat-optimizer/main/tcl-debloat-optimizer.ps1 | iex
+#    irm https://raw.githubusercontent.com/Livvaa/TCL-Google-TV-Debloat-Optimizer/main/tcl-debloat-optimizer.ps1 | iex
 # ============================================================
 
 function Show-Banner {

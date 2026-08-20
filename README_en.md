@@ -20,7 +20,7 @@
 Open PowerShell and paste the following command:
 
 ```powershell
-irm https://raw.githubusercontent.com/Livvaa/tcl-google-tv-debloat-optimizer/main/tcl-debloat-optimizer.ps1 | iex
+irm https://raw.githubusercontent.com/Livvaa/TCL-Google-TV-Debloat-Optimizer/main/tcl-debloat-optimizer.ps1 | iex
 ```
 
 > **No installation required.** The script automatically downloads ADB from Google, performs the debloat process, and cleans up after itself. It leaves no trace on your system.

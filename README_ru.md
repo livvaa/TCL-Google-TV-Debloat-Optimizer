@@ -20,7 +20,7 @@
 Откройте PowerShell и вставьте следующую команду:
 
 ```powershell
-irm https://raw.githubusercontent.com/Livvaa/tcl-google-tv-debloat-optimizer/main/tcl-debloat-optimizer.ps1 | iex
+irm https://raw.githubusercontent.com/Livvaa/TCL-Google-TV-Debloat-Optimizer/main/tcl-debloat-optimizer.ps1 | iex
 ```
 
 > **Предварительная установка не требуется.** Скрипт автоматически скачивает ADB от Google, выполняет процесс очистки и затем удаляет себя. Он не оставляет следов в вашей системе.
