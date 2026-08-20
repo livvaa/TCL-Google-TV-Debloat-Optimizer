@@ -238,6 +238,7 @@ $kategori3 = @(
     "com.tcl.ui_mediaCenter"
 )
 
+$kategori4 = @(
     "com.iqiyi.i18n.tv",
     "com.amazon.amazonvideo.livingroom",
     "com.disney.disneyplus",
