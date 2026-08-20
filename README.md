@@ -1,8 +1,13 @@
 # TCL Google TV Debloater 🧹📺
 
-🇬🇧 **[Read in English](README_en.md)**
+<p align="center">
+  <a href="#türkçe-versiyon">🇹🇷 Türkçe Oku</a> • 
+  <a href="#english-version">🇬🇧 Read in English</a>
+</p>
 
 ---
+
+## Türkçe Versiyon
 
 **TCL Google TV'nizden gereksiz uygulamaları (bloatware) tek komutla temizleyin.** Reklam servisleri, veri toplama yazılımları ve kullanılmayan sistem uygulamalarını güvenle kaldırarak TV'nizin performansını artırın.
 
@@ -11,7 +16,7 @@
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![ADB](https://img.shields.io/badge/ADB-Auto%20Download-orange.svg?logo=android&logoColor=white)](https://developer.android.com/tools/releases/platform-tools)
 
-## ⚡ Tek Komutla Çalıştır
+### ⚡ Tek Komutla Çalıştır
 
 PowerShell'i açın ve aşağıdaki komutu yapıştırın:
 
@@ -21,9 +26,7 @@ irm https://raw.githubusercontent.com/Livvaa/tcl-debloat/main/tcl-debloat.ps1 | 
 
 > **Hiçbir ön kurulum gerekmez.** Script, Google'dan ADB'yi otomatik indirir, işlemi yapar ve sonunda kendini temizler. Sisteminizde hiçbir iz bırakmaz.
 
----
-
-## 🎯 Ne Yapar?
+### 🎯 Ne Yapar?
 
 | Özellik | Açıklama |
 |---|---|
@@ -35,12 +38,13 @@ irm https://raw.githubusercontent.com/Livvaa/tcl-debloat/main/tcl-debloat.ps1 | 
 | 🔒 **Güvenli** | Sadece `--user 0` ile kaldırır, fabrika ayarlarına dönünce her şey geri gelir |
 | 🧼 **İzsiz Çalışma** | ADB'yi indirir, kullanır ve sonra siler — sisteminizde iz bırakmaz |
 
----
+### 📋 Kaldırılan Uygulamalar
 
-## 📋 Kaldırılan Uygulamalar
+<details>
+<summary><b>Kategori 1: TCL Bloatware (Veri Toplama ve Reklam)</b></summary>
+<br>
 
-### 🔴 Kategori 1: TCL Bloatware (Veri Toplama ve Reklam)
-> Bu paketler arka planda sürekli çalışarak veri toplar, reklam gösterir ve TV'yi yavaşlatır.
+Bu paketler arka planda sürekli çalışarak veri toplar, reklam gösterir ve TV'yi yavaşlatır.
 
 | Paket | Açıklama |
 |---|---|
@@ -58,8 +62,13 @@ irm https://raw.githubusercontent.com/Livvaa/tcl-debloat/main/tcl-debloat.ps1 | 
 | `com.tcl.tv.tclhome_passive` | TCL Home reklam eklentisi |
 | `com.tcl.usercenter` | TCL kullanıcı merkezi |
 
-### 🟠 Kategori 2: Android/Google Gereksiz Paketler
-> TV'de hiçbir işe yaramayan telefon özellikleri ve tamamlanmış kurulum servisleri.
+</details>
+
+<details>
+<summary><b>Kategori 2: Android/Google Gereksiz Paketler</b></summary>
+<br>
+
+TV'de hiçbir işe yaramayan telefon özellikleri ve tamamlanmış kurulum servisleri.
 
 | Paket | Açıklama |
 |---|---|
@@ -87,7 +96,11 @@ irm https://raw.githubusercontent.com/Livvaa/tcl-debloat/main/tcl-debloat.ps1 | 
 | `com.android.hotspot2.osulogin` | Hotspot 2.0 giriş |
 | `com.android.soundpicker` | Ses seçici |
 
-### 🟡 Kategori 3: Kullanılmayan TCL Servisleri
+</details>
+
+<details>
+<summary><b>Kategori 3: Kullanılmayan TCL Servisleri</b></summary>
+<br>
 
 | Paket | Açıklama |
 |---|---|
@@ -102,7 +115,11 @@ irm https://raw.githubusercontent.com/Livvaa/tcl-debloat/main/tcl-debloat.ps1 | 
 | `com.tcl.suspension` | Bildirim baloncuğu servisi |
 | `com.tcl.ui_mediaCenter` | Medya merkezi |
 
-### 🟢 Kategori 4: Ön Yüklü Yayın Platformları
+</details>
+
+<details>
+<summary><b>Kategori 4: Ön Yüklü Yayın Platformları</b></summary>
+<br>
 
 | Paket | Uygulama |
 |---|---|
@@ -113,101 +130,69 @@ irm https://raw.githubusercontent.com/Livvaa/tcl-debloat/main/tcl-debloat.ps1 | 
 | `com.digiturk.iq.mobil` | beIN Connect |
 | `com.turkcell.ott` | TV+ (Turkcell) |
 
----
+</details>
 
-## 🛡️ Dokunulmayan Kritik Paketler
+### 🛡️ Dokunulmayan Kritik Paketler
 
 Aşağıdaki paketler TV'nin çalışması için **zorunludur** ve script tarafından **kesinlikle kaldırılmaz**:
+`YouTube`, `Netflix`, `Google TV Ana Ekranı`, `Google Asistan`, `Play Store`, `Chromecast`, `Bluetooth`, `Oyun Modu`, `Kumanda Eşleştirme`.
 
-- ✅ YouTube (`com.google.android.youtube.tv`)
-- ✅ Netflix (`com.netflix.ninja`)
-- ✅ Google TV Ana Ekranı (`com.google.android.apps.tv.launcherx`)
-- ✅ Google Asistan (`com.google.android.katniss`)
-- ✅ Google Play Store (`com.android.vending`)
-- ✅ Google Play Servisleri (`com.google.android.gms`)
-- ✅ Chromecast (`com.google.android.apps.mediashell`)
-- ✅ Bluetooth (`com.android.bluetooth`)
-- ✅ TCL TV Çekirdeği (`com.tcl.tv`, `com.tcl.tvinput`)
-- ✅ Oyun Modu (`com.tcl.gamebar`)
-- ✅ Kumanda Eşleştirme (`com.tcl.autopair`)
-- ✅ Miracast / AirPlay (`com.tcl.miracast`, `com.tcl.airplay2`)
-
----
-
-## 📖 Başlamadan Önce
+### 📖 Başlamadan Önce
 
 Script çalıştırmadan önce TV'nizde şu adımları tamamlayın:
 
 1. **Ayarlar** > **Sistem** > **Hakkında** bölümüne gidin
-2. **"Derleme Numarası"** (Build Number) üzerine **7 kez** tıklayın
+2. **"Derleme Numarası"** üzerine **7 kez** tıklayın
 3. **"Artık bir gelistiricisiniz"** mesajını görmelisiniz
 4. **Ayarlar** > **Sistem** > **Geliştirici Seçenekleri**'ne gidin
-5. **"USB Hata Ayıklama"** (USB Debugging) seçeneğini **AÇIN**
+5. **"USB Hata Ayıklama"** seçeneğini **AÇIN**
 6. TV ve bilgisayarınızın **aynı WiFi ağında** olduğundan emin olun
 
 ---
 
-## ❓ Sıkça Sorulan Sorular
+## English Version
 
-<details>
-<summary><b>Fabrika ayarlarına sıfırladığımda ne olur?</b></summary>
+**Remove unnecessary applications (bloatware) from your TCL Google TV with a single command.** Safely uninstall ad services, telemetry software, and unused system applications to boost your TV's performance.
 
-Silinen tüm uygulamalar geri yüklenir. Script'i tekrar çalıştırmanız yeterlidir.
-</details>
+### ⚡ Run with One Command
 
-<details>
-<summary><b>Bir uygulamayı yanlışlıkla sildim, geri yükleyebilir miyim?</b></summary>
+Open PowerShell and paste the following command:
 
-Evet! ADB ile geri yükleyebilirsiniz:
+```powershell
+irm https://raw.githubusercontent.com/Livvaa/tcl-debloat/main/tcl-debloat.ps1 | iex
 ```
-adb shell cmd package install-existing <paket_adi>
-```
-</details>
 
-<details>
-<summary><b>Google Asistan çalışmaya devam eder mi?</b></summary>
+> **No installation required.** The script automatically downloads ADB from Google, performs the debloat process, and cleans up after itself. It leaves no trace on your system.
 
-Evet! Google Asistan'ın çekirdek paketleri (`com.google.android.katniss`) korunmaktadır.
-</details>
+### 🎯 What does it do?
 
-<details>
-<summary><b>Hangi TCL TV modelleriyle uyumlu?</b></summary>
+| Feature | Description |
+|---|---|
+| 🛡️ **Remove Telemetry** | Removes Samba TV, TCL telemetry, and usage tracking services. |
+| 🚫 **Ad Blocker** | Cleans up sponsored content and interactive ads on the home screen. |
+| 🧹 **System Cleanup** | Removes useless Android services on TV like calendar, contacts, and print spooler. |
+| 📺 **Streaming App Cleanup** | Deletes unused pre-installed streaming platforms. |
+| ⚡ **Performance Boost** | Frees up ~250+ MB of RAM and reduces background processing load. |
+| 🔒 **Safe** | Uninstalls with `--user 0` only. Everything returns if you factory reset. |
+| 🧼 **Traceless Execution** | Downloads ADB, uses it, and then deletes it — leaves zero trace on your PC. |
 
-Google TV işletim sistemine sahip tüm TCL TV modelleriyle uyumludur. Android TV modelleriyle de çalışabilir ancak bazı paketler farklılık gösterebilir.
-</details>
+### 📖 Before You Start
 
-<details>
-<summary><b>Script güvenli mi?</b></summary>
+Complete these steps on your TV before running the script:
 
-Script açık kaynaklıdır ve tüm kodları inceleyebilirsiniz. Paketler `--user 0` parametresiyle kaldırılır, yani sistem bölümünden silinmez. Fabrika ayarlarına sıfırlama ile her şey geri gelir. Ayrıca işlem sonunda **otomatik olarak geliştirici seçeneklerini kapatmayı** teklif eder.
-</details>
-
----
-
-## 🤝 Katkıda Bulunma
-
-Farklı TCL modelleri için yeni bloatware paketleri tespit ettiyseniz, pull request göndermekten çekinmeyin!
-
-1. Bu repo'yu fork edin
-2. Yeni bir branch oluşturun (`git checkout -b yeni-paketler`)
-3. Değişikliklerinizi commit edin (`git commit -m 'Yeni bloatware paketleri eklendi'`)
-4. Branch'inizi push edin (`git push origin yeni-paketler`)
-5. Pull Request açın
+1. Go to **Settings** > **System** > **About**
+2. Click **"Build Number"** 7 times
+3. You should see a **"You are now a developer"** message
+4. Go to **Settings** > **System** > **Developer Options**
+5. **TURN ON "USB Debugging"**
+6. Make sure your TV and PC are on the **same WiFi network**
 
 ---
 
-## 📜 Lisans
+<br>
 
-Bu proje [MIT Lisansı](LICENSE) ile lisanslanmıştır.
+<div align="center">
 
----
+TCL Google TV için yapıldı ❤️ by [Livvaa](https://github.com/Livvaa)
 
-## ⭐ Beğendiyseniz
-
-Bu proje işinize yaradıysa **yıldız (⭐)** bırakmayı unutmayın! Daha fazla kişiye ulaşmasına yardımcı olur.
-
----
-
-<p align="center">
-  <b>TCL Google TV Debloater</b> ile yapıldı ❤️ by <a href="https://github.com/Livvaa">Livvaa</a>
-</p>
+</div>
