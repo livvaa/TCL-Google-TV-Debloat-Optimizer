@@ -171,7 +171,7 @@ Write-Host "    - Android/Google gereksiz paketleri silinecek" -ForegroundColor 
 Write-Host "    - Kullanilmayan yayin platformlari silinecek" -ForegroundColor Yellow
 Write-Host ""
 Write-Host "    Korunan: " -ForegroundColor Green -NoNewline
-Write-Host "YouTube, Netflix, GameBar, Autopair" -ForegroundColor White
+Write-Host "YouTube, GameBar, Autopair" -ForegroundColor White
 Write-Host ""
 
 $confirm = Read-Host "  Devam etmek istiyor musunuz? (E/H)"
@@ -209,7 +209,6 @@ $kategori2 = @(
     "com.google.android.videos",
     "com.google.android.tts",
     "com.google.android.partnersetup",
-    "com.google.android.youtube.tvmusic",
     "com.google.android.play.games",
     "com.android.providers.calendar",
     "com.android.providers.contacts",
@@ -239,13 +238,14 @@ $kategori3 = @(
     "com.tcl.ui_mediaCenter"
 )
 
-$kategori4 = @(
     "com.iqiyi.i18n.tv",
     "com.amazon.amazonvideo.livingroom",
     "com.disney.disneyplus",
     "com.exxen.android",
     "com.digiturk.iq.mobil",
-    "com.turkcell.ott"
+    "com.turkcell.ott",
+    "com.netflix.ninja",
+    "com.google.android.youtube.tvmusic"
 )
 
 # ============================================================
