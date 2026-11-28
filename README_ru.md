@@ -43,9 +43,9 @@ irm https://raw.githubusercontent.com/Livvaa/TCL-Google-TV-Debloat-Optimizer/mai
 
 | Категория | Пакеты |
 |---|---|
-| **TCL Bloatware** | `com.tcl.ttvs`, `com.tcl.interactive`, `tv.samba.ssm.ui`, `com.tcl.waterfall.overseas`, `com.tcl.partnercustomizer`, `com.tcl.useragreement`, `com.tcl.logkit`, `com.tcl.guard`, `com.tcl.exhibit`, `com.tcl.messagebox`, `com.tcl.dashboard`, `com.tcl.tv.tclhome_passive`, `com.tcl.usercenter` |
+| **TCL Bloatware** | `com.tcl.ttvs`, `com.tcl.interactive`, `tv.samba.ssm.ui`, `com.tcl.waterfall.overseas`, `com.tcl.partnercustomizer`, `com.tcl.useragreement`, `com.tcl.logkit`, `com.tcl.guard`, `com.tcl.exhibit`, `com.tcl.messagebox`, `com.tcl.tv.tclhome_passive`, `com.tcl.usercenter` |
 | **Google/Android** | `com.google.android.tungsten.setupwraith`, `com.google.android.feedback`, `com.google.android.syncadapters.calendar`, `com.google.android.marvin.talkback`, `com.google.android.onetimeinitializer`, `com.google.android.videos`, `com.google.android.tts`, `com.google.android.partnersetup`, `com.google.android.play.games`, `com.android.providers.calendar`, `com.android.providers.contacts`, `com.android.printspooler`, `com.android.dreams.basic`, `com.android.wallpaper.livepicker`, `com.android.wallpaperbackup`, `com.android.htmlviewer`, `com.android.providers.userdictionary`, `com.android.cts.priv.ctsshim`, `com.android.cts.ctsshim`, `com.android.managedprovisioning`, `com.android.hotspot2.osulogin`, `com.android.soundpicker` |
-| **Ненужные службы** | `com.tcl.channelplus`, `com.tcl.magiconnectfree`, `com.tcl.smartalexa`, `com.tcl.esticker`, `com.tcl.hearaid`, `com.tcl.repairguide`, `com.tcl.ocean.instructions`, `com.tcl.t_solo`, `com.tcl.suspension`, `com.tcl.ui_mediaCenter` |
+| **Ненужные службы** | `com.tcl.channelplus`, `com.tcl.magiconnectfree`, `com.tcl.smartalexa`, `com.tcl.esticker`, `com.tcl.hearaid`, `com.tcl.repairguide`, `com.tcl.ocean.instructions`, `com.tcl.t_solo`, `com.tcl.ui_mediaCenter` |
 | **Стриминговые платформы** | `com.iqiyi.i18n.tv`, `com.amazon.amazonvideo.livingroom`, `com.disney.disneyplus`, `com.exxen.android`, `com.digiturk.iq.mobil`, `com.turkcell.ott`, `com.netflix.ninja`, `com.google.android.youtube.tvmusic` |
 
 ## 🛡️ Защищенные пакеты

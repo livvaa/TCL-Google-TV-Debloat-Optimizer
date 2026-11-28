@@ -165,7 +165,7 @@ Write-Host ""
 Write-Section "ONAY"
 Write-Host ""
 Write-Host "  Asagidaki islemler yapilacak:" -ForegroundColor White
-Write-Host "    - 50 adet gereksiz uygulama/servis kaldirilacak" -ForegroundColor Yellow
+Write-Host "    - 51 adet gereksiz uygulama/servis kaldirilacak" -ForegroundColor Yellow
 Write-Host "    - TCL veri toplama, reklam ve bloatware servisleri silinecek" -ForegroundColor Yellow
 Write-Host "    - Android/Google gereksiz paketleri silinecek" -ForegroundColor Yellow
 Write-Host "    - Kullanilmayan yayin platformlari silinecek" -ForegroundColor Yellow
@@ -195,7 +195,6 @@ $kategori1 = @(
     "com.tcl.guard",
     "com.tcl.exhibit",
     "com.tcl.messagebox",
-    "com.tcl.dashboard",
     "com.tcl.tv.tclhome_passive",
     "com.tcl.usercenter"
 )
@@ -234,7 +233,6 @@ $kategori3 = @(
     "com.tcl.repairguide",
     "com.tcl.ocean.instructions",
     "com.tcl.t_solo",
-    "com.tcl.suspension",
     "com.tcl.ui_mediaCenter"
 )
 
